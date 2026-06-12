@@ -1,0 +1,555 @@
+what is Programming Language?
+-----------------------------
+a language is a set of instructions to intend the computer or machine per formeing a one task, is known as a Programming Language.
+
+Levels of Programming Languages:
+--------------------------------
+the Programming Langauges can be categorized into 2 levels, they are
+
+	1).Low Level Programming Languags
+
+	2).High Level Programming Languages
+
+Low Level Programming Languags:
+-------------------------------
+any programming language instructions are directly understanding by the Processor, that type of programming languages are called Low Level Programming Languags.
+
+	ex: 8086,8051,8085
+
+High Level Programming Languages:
+----------------------------------
+any programming Language instructions are directly understanding by the Human-Being's, that type of programming languages are called High Level Programming Languages.
+
+	ex: C,C++,Python,Java,.Net,Go lang,Rust,PHP,Ruby,JavaScript,Perl,
+	    Modula1,Modula2,Modula3,.....
+
+types of High Level Programming Languages:
+-------------------------------------------
+the High Level Programming Langauges can be categorized into 4 type's, they are
+
+	1).Procedure Oriented Programming Languages(POPL)
+
+	2).Object Oriented Programming Languages(OOPL)
+
+	3).Scripting Programming Languages(SPL)
+
+	4).Modular Programming Languages(MPL)
+
+Procedure Oriented Programming Languages(POPL)
+-----------------------------------------------
+	Any High Level Programming Language which support Function's concept, that type of High Level Programming Languages are called Procedure Oriented Programming Languages(POPL).
+
+	ex: C,Python
+
+Object Oriented Programming Languages(OOPL):
+---------------------------------------------
+	Any High Level Programming Language which support OOP's concepts, that type of High Level Programming Languages are called Object Oriented Programming Languages(OOPL).
+
+	ex: C++,Python,Java,.Net,....
+
+
+Scripting Programming Languages(SPL)
+-------------------------------------
+	any High Level Programming Language which support Dynamic Data Type's and Interpreter Concept's, That type of High Level Programming Languages are called Scripting Programming Languages.
+
+	ex: Python,JavaScript,Perl,Ruby,Shell-Scripting,...
+
+Modular Programming Languages(MPL):
+-----------------------------------
+	any High Level Programming Language which support Module's concept, that type of High Level Programming Languages are called Modular Programming Languages(MPL).
+
+	ex: Modula1,Modula2,Modula3,Python
+
+what is Datatype?
+----------------
+to represent the type of the data.
+
+in Generally, the datatype can be categorized into 2 type's, they are
+
+	1).Static Datatype's
+
+	2).Dynamic Datatype's
+
+Static Datatype's:
+-------------------
+the programmer/developer to assign the datatype to the variables by explicitly at the time of declaring the variables, is known static datatype's concept.
+
+any high level programming language which support static datatype's concept, that type of high level programming languages are called Static Typed Languages.
+
+	ex: C,C++,Java,.Net,Go lang,....
+
+example in C programming
+-------
+	demo.c
+	-------
+#include<stdio.h>
+void main()
+{
+   int eid=101;
+   char ename[40]="siva";
+   float esal=30000.0;
+   printf("%d %s %f",eid,ename,esal);
+}
+
+Dynamic Datatype's:
+--------------------
+the programmer/developer dont assign the datatype to the variables by explicitly at the time of declaring the variables but at run time automatically to assign the datatype to the variables based on the value of that variables, is known as a dynamic datatype's concept.
+
+any high level programming language which support dynamic datatype's concept, that type of high level programming languages are called Dynamically Typed Languages.
+
+	ex: Python,JavaScript
+
+example in Python Programming
+-------
+	demo.py
+	--------
+eid=101
+ename="siva"
+esal=30000.0
+print(eid,ename,esal)
+
+what is Compiler?
+------------------
+a Compiler is a predefined program, to convert High Level(Human Readable format) into Low Level(Machine Understandable format) code.
+
+the comipler takes entire/whole/complete source code as a input at a time and converting into machine code.
+
+any high level programming language which support compiler that type of high level programming languages are called Compiled Programming Languages.
+
+	ex: C,C++,Java,.Net,Go lang,...
+
+what is Interpreter?
+--------------------
+an Interpreter is a predefined program, to convert High Level(Human Readable format) into Low Level(Machine Understandable format) code.
+
+the Interpreter takes the input as statement by statement from source code and converting into machine code.
+
+any high level programming language which support Interpreter concept, that type of high level programming languages are called Interpreted Languages.
+
+	ex: Python,JavaScript,Perl,Ruby,Shell-Scripting,...
+
+what is Garbage Collector?
+--------------------------
+the Garbage Collector is a one predefined program to perform the Automatic Garbage Collection i.e., automatically to deallocate the memory space for unused/unreferenced objects.
+
+once Garbage Collector is executed more memory space is available so that the rest of the program execution become fast.
+
+any high level programming language which support Garbage Collector concept, that type of High Level Programming Languages are called Garbage Collected Languages.
+
+	ex: Java,Python,.Net,Go Lang,....
+
+			Python
+			-------
+What is Python?
+---------------
+Python is a General Purpose Programming Language
+Python is a High Level Programming Language
+Python is a Multi-Paradigm
+Python support Both Interactive and Batch Mode Execution
+
+		(or)
+
+Python is a General Purpose,High Level,Interpreted,Interactive,Modular,Dynamically Typed,Garbage Collected,Procedure Oriented,Object Oriented and Scripting Programming Language.
+
+History of Python:
+-------------------
+Python Was Developed by the "Guido Van Rossum" in the year of 1991(Actually this Project Implementation his started in early of 1980's i.e., Dec-1989).
+
+The Name Python was derived from the "Guido Van Rossum" favourite TV Fun show "the complete monty python's flying circus".
+
+He is a Dutch Programmer, best known as a Creator of the Python Programming Language i.e., he is Father of Python Programming Language.
+
+Currently He is working in Microsoft.
+
+the python programming language implementation his influenced by majorly 2 programming languages, they are
+
+	1).ABC
+	2).Modula3
+
+Advantages of Python:
+-----------------------
+1).Simple Syntax
+	in python, there's no concept of ;,{},()
+	python always follow the "Space Indentation" concept
+
+ex: if block representation
+---
+	C/C++/Java/.Net			Python
+	---------------			----------
+	if(condition)			if condition:
+        {					stmt_1
+           stmt_1;				stmt_2
+             stmt_2;				......
+	   ......				stmt_n
+	 stmt_n;
+	}
+
+2).Less Code
+
+	Python programs having Less code when compared to other programming languages programs code like C,C++,Java,.Net,Go,...
+
+ex:
+---
+write a C program to print "hello world!"?
+
+	demo.c
+	------
+#include<stdio.h>
+void main()
+{
+   printf("hello world!");
+}
+
+write a Java program to print "hello world!"?
+
+	demo.java
+	---------
+import java.io.*;
+class Test
+{
+   public static void main(String[] args)
+   {
+       System.out.println("hello world!");
+    }
+}
+
+write a Python program to print "hello world!"?
+
+	demo.py
+	-------
+print("hello world!")
+
+3).Dynamically Typed Language
+
+ex:
+---
+write a C program(Static Typed Language) to perform the addition operation on two different types of numerical values?
+
+	demo.c
+	-------
+#include<stdio.h>
+void main()
+{
+   int x=10;
+   float y=2.3;
+   float z=x+y;
+   printf("%f",z);
+}
+
+write a Python program(Dynamically Typed Language) to perform the addition operation on two different types of numerical values?
+
+	demo.py
+	-------
+x=10
+y=2.3
+z=x+y
+print(z)
+
+4).Python Provides N no.of Builtin Libraries/Packages/Modules
+
+Features of Python:
+-------------------
+1).Easy-To-Learn
+2).Easy-To-Read
+3).Easy-To-Use
+4).Easy-To-Maintain
+5).Portable
+6).Cross-Platform
+7).Secure
+8).Scalable
+9).Extendable
+10).Flexible
+11).Robust
+12).Versatile
+13).Strongly Typed Language
+14).Garbage Collected Language
+15).Interpreted Language
+16).it support Multi-Threading and Multi-Processing
+17).it support all type of database connections
+18).Free and Open-Source
+
+Note:
+-----
+Python is Completely Free and Open-Source Project,it is maintained by PSF(Python Software Foundation) Team.
+
+	www.python.org		--> Python Official Website
+
+What we Can do With Python?
+-----------------------------
+1).Robotic Process Automation(RPA)
+2).Artificial Intelligence(AI)
+3).Data Science
+4).Data Analytics
+5).Data Engineering
+6).Big-Data
+7).Web Application Development
+8).GUI Application Development
+9).ERP Application Development
+10).GIS Application Development
+11).Mobile Application Development
+12).Networking Application Development
+13).Scientific Application Development
+14).Animations
+15).Automation Testing
+16).Networking Automation
+17).Cloud Computing
+18).Quantom Computing
+19).IOT
+20).DevOps
+21).DevSecOps
+22).MLOps
+23).FinOps
+24).AiOps
+25).Cyber Security
+26).Blockchain
+27).Admin Activities(DBA,Sys Admin,N/W Admin,OS Admin)
+28).Gen AI & Agentic AI
+29).Web Scrapping
+30).Medical & Healthcare System's
+	....
+	....
+
+who should learn Python?
+------------------------
+Students
+Graduates/Freshers
+Career Switchers(from Non-IT to IT)
+Data Professionals(Data Scientists,Data Analysts,Data Engineers,Big Data Engineers)
+Developers
+Test Engineers/QA Engineers
+DevOps Engineers
+IOT Engineers
+Cloud Engineers
+AI/ML Engineers
+RPA Developers
+Gen AI Developers
+Network Engineers
+Cyber Security Professionals
+	....
+	....
+
+
+Implementations of Python:
+---------------------------
+Python is a Language Specification, and different groups have created their own Implementations of Python Interpreter.
+
+these implementations are differ in speed,compatibility and purpose.
+
+1.Cpython:
+--------
+Cpython is the default and most widely used implementation written in C-programming
+
+Compiles Python Code into bytecode which is executed by the Python Virtual Machine(PVM).
+
+It support all Python Libraries
+
+2.Jython:
+--------
+Jython is the Another Implemenation of Python written in Java
+
+It Runs on the Java Virtual Machine(JVM)
+
+can import and use Java Libraries directly
+
+3.IronPython:
+-----------
+IronPython is the another Implementation of Python for the .Net Framework(C#).
+
+it Integrates well with .NET Libraries
+
+4.PyPy:
+------
+It written in Python(Rpython) itself.
+
+it uses JIT(Just-In-Time) Compiler, making it much faster for many applications compared to CPython.
+
+5.MicroPython:
+------------
+it is an another implementation of Python3 for micro-controllers(IOT Devices)
+
+It is a Light weight and optimized for devices with low memory
+
+6.Stackless Python:
+------------------
+it is a varient of Cpython
+
+it focus on concurrency and micro-threads without using os threads
+
+7.Cython:
+-------
+it is not a seperate interpreter but an Enhancement
+
+it is a superset of python that comiles to C
+
+it is great for speed optimization and wrapping C/C++ libraries
+
+Distributions of Python:
+--------------------------
+a python distribution is a pre-packaged bundle of the python interpreter along with additional libraries,tools and configurations for specific purposes.
+
+the popular python distributions are:
+
+1).Standard Python Distribution(Cpython):
+it comes from www.python.org
+it includes only the standard Library
+it is a light-weight, but you may need to manually install extra libraries using pip.
+
+2).Anaconda distribution:
+it is widely used in Data Science,AI and Machine Learning.
+it comes with python,jupyter notebook,spyder IDE and many scientifi libraries pre-installed(NumPy,Pandas,matplotlib,scikit-learn,TensorFlow,...)
+has it's own package manager called conda
+
+3).ActivePython:
+it is a Commercial python distribution by ActiveState
+it comes with enterprise-grade support and pre-compiled libraries
+
+4).WinPython:
+it is a portable distribution for windows
+Doesn't required installation
+
+
+Note:
+-----
+Implementations= Different Versions of Python Interpreter(CPython,Jython,PyPy,....)
+
+Distributions= Bundled Python + Libraries + Tools(Cpython,Anaconda,ActivePython,...)
+
+what is Comment?
+----------------
+A comment is a part of a program's source code that is ignored by the compiler or interpreter.
+
+A comment is basically a text note that gives an explanation about the source code.
+
+We include the comments in our source code, to increase the readability of the program.
+
+how to represent the Comments in Python?
+----------------------------------------
+we can represents the comments in python, in two ways
+
+	1).single line comment
+
+		# comment_line
+
+	2).multi line comment
+
+		""" comment_line_1
+		    comment_line_2
+	                .....
+		    comment_line_n """
+
+
+ex:
+---
+	demo.py(without comments)
+	-------
+x=10
+y=20
+print(x+y)
+print(x-y)
+print(x*y)
+print(x/y)
+
+	output
+	------
+30
+-10
+200
+0.5
+
+ex2:
+----
+	demo.py(with comments)
+	-------
+""" write a python program to perform the arithmetic calculations like:
+    1).Addition
+    2).Subtraction
+    3).Multiplication
+    4).Division """
+#variable Decleration
+x=10
+y=20
+
+print(x+y)#Addition
+print(x-y)#Subtraction
+print(x*y)#Multiplication
+print(x/y)#Division
+
+	output
+	------
+30
+-10
+200
+0.5
+
+Versions of Python:
+-------------------
+Initially, the python released into the market in the year of 1991.
+
+the Python1.0 version is released into the market in the year of 1994.
+
+the python1.x versions don't support Garbage Collector concept.
+
+the Python2.0 version is released into the market in the year of 2000.
+
+from python2.0 version onwards, the python language also support Garbage Collector concept.
+
+the Python3.0 version is released into the market in the year of 2008.
+
+	Python3.x	--> 3.0,3.1,3.2,....,3.14.3(feb-2026)
+
+note:
+-----
+the PSF(Python Software Foundation) Team completely to stop the python2.x versions.
+
+the python2.7.18(20-apr-2020) is the last release of Python2.x versions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
